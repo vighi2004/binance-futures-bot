@@ -47,3 +47,24 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Secrets — never commit these
+.env
+*.env
+.env.*
+!.env.example
+
+# Bot runtime logs
+bot/bot.log
+bot/bot.log.*
+trading-bot/bot.log
+trading-bot/bot.log.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
