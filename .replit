@@ -26,3 +26,9 @@ externalPort = 80
 [[ports]]
 localPort = 8081
 externalPort = 8081
+
+[userenv]
+
+[userenv.shared]
+"API KEY" = "93neopZBLWLFRnQ5A1s8enJZo4DmmoqIE7Q1xqkcsJEnwoDoOH3miEWpEVQPjoMM"
+"SECRET KEY" = "rbO9T10uOtOJ9gqHUE47hFnL2CJE6LMUjsvE4xGQxhtgjSziPtfz8MwjgXq1LTyD"
